@@ -1,0 +1,116 @@
+# Episode 5: ChartDB (Database Visualization Tool) — $9K MRR
+
+## Matched Tactics
+
+- ahrefs
+- hacker news
+- reddit
+- seo
+
+## Recommended Skills (49 found)
+
+### ai-ml
+
+| Skill | Description |
+|-------|-------------|
+| [ai-seo](../skills/ai-seo) | Optimize content for AI search and LLM citations across AI Overviews, ChatGPT, Perplexity, Claude, Gemini, and similar systems. Use when improving AI visibility, answer engine optimization, or citatio |
+
+### automation
+
+| Skill | Description |
+|-------|-------------|
+| [apify-trend-analysis](../skills/apify-trend-analysis) | Discover and track emerging trends across Google Trends, Instagram, Facebook, YouTube, and TikTok to inform content strategy. |
+
+### business
+
+| Skill | Description |
+|-------|-------------|
+| [pricing-strategy](../skills/pricing-strategy) | Design pricing, packaging, and monetization strategies based on value, customer willingness to pay, and growth objectives. |
+
+### content
+
+| Skill | Description |
+|-------|-------------|
+| [content-marketer](../skills/content-marketer) | Elite content marketing strategist specializing in AI-powered content creation, omnichannel distribution, SEO optimization, and data-driven performance marketing. |
+| [seo](../skills/seo) | Run a broad SEO audit across technical SEO, on-page SEO, schema, sitemaps, content quality, AI search readiness, and GEO. Use as the umbrella skill when the user asks for a full SEO analysis or strate |
+| [seo-audit](../skills/seo-audit) | Diagnose and audit SEO issues affecting crawlability, indexation, rankings, and organic performance. |
+| [seo-authority-builder](../skills/seo-authority-builder) | Analyzes content for E-E-A-T signals and suggests improvements to build authority and trust. Identifies missing credibility elements. Use PROACTIVELY for YMYL topics.  |
+| [seo-cannibalization-detector](../skills/seo-cannibalization-detector) | Analyzes multiple provided pages to identify keyword overlap and potential cannibalization issues. Suggests differentiation strategies. Use PROACTIVELY when reviewing similar content. |
+| [seo-content](../skills/seo-content) | Content quality and E-E-A-T analysis with AI citation readiness assessment. Use when user says "content quality", "E-E-A-T", "content analysis", "readability check", "thin content", or "content audit" |
+| [seo-content-auditor](../skills/seo-content-auditor) | Analyzes provided content for quality, E-E-A-T signals, and SEO best practices. Scores content and provides improvement recommendations based on established guidelines. |
+| [seo-content-planner](../skills/seo-content-planner) | Creates comprehensive content outlines and topic clusters for SEO. Plans content calendars and identifies topic gaps. Use PROACTIVELY for content strategy and planning.  |
+| [seo-content-refresher](../skills/seo-content-refresher) | Identifies outdated elements in provided content and suggests updates to maintain freshness. Finds statistics, dates, and examples that need updating. Use PROACTIVELY for older content. |
+| [seo-content-writer](../skills/seo-content-writer) | Writes SEO-optimized content based on provided keywords and topic briefs. Creates engaging, comprehensive content following best practices. Use PROACTIVELY for content creation tasks. |
+| [seo-forensic-incident-response](../skills/seo-forensic-incident-response) | Investigate sudden drops in organic traffic or rankings and run a structured forensic SEO incident response with triage, root-cause analysis and recovery plan. |
+| [seo-fundamentals](../skills/seo-fundamentals) | Core principles of SEO including E-E-A-T, Core Web Vitals, technical foundations, content quality, and how modern search engines evaluate pages. |
+| [seo-image-gen](../skills/seo-image-gen) | Generate SEO-focused images such as OG cards, hero images, schema assets, product visuals, and infographics. Use when image generation is part of an SEO workflow or content publishing task. |
+| [seo-keyword-strategist](../skills/seo-keyword-strategist) | Analyzes keyword usage in provided content, calculates density, suggests semantic variations and LSI keywords based on the topic. Prevents over-optimization. Use PROACTIVELY for content optimization. |
+| [seo-meta-optimizer](../skills/seo-meta-optimizer) | Creates optimized meta titles, descriptions, and URL suggestions based on character limits and best practices. Generates compelling, keyword-rich metadata. Use PROACTIVELY for new content. |
+| [seo-plan](../skills/seo-plan) | Strategic SEO planning for new or existing websites. Industry-specific templates, competitive analysis, content strategy, and implementation roadmap. Use when user says "SEO plan", "SEO strategy", "co |
+| [seo-snippet-hunter](../skills/seo-snippet-hunter) | Formats content to be eligible for featured snippets and SERP features. Creates snippet-optimized content blocks based on best practices. Use PROACTIVELY for question-based content. |
+| [seo-structure-architect](../skills/seo-structure-architect) | Analyzes and optimizes content structure including header hierarchy, suggests schema markup, and internal linking opportunities. Creates search-friendly content organization. |
+| [youtube-summarizer](../skills/youtube-summarizer) | Extract transcripts from YouTube videos and generate comprehensive, detailed summaries using intelligent analysis frameworks |
+
+### data
+
+| Skill | Description |
+|-------|-------------|
+| [x-twitter-scraper](../skills/x-twitter-scraper) | X (Twitter) data platform skill — tweet search, user lookup, follower extraction, engagement metrics, giveaway draws, monitoring, webhooks, 19 extraction tools, MCP server. |
+
+### front-end
+
+| Skill | Description |
+|-------|-------------|
+| [fixing-metadata](../skills/fixing-metadata) | Audit and fix HTML metadata including page titles, meta descriptions, canonical URLs, Open Graph tags, Twitter cards, favicons, JSON-LD structured data, and robots directives. Use when adding or revie |
+| [landing-page-generator](../skills/landing-page-generator) | Generates high-converting Next.js/React landing pages with Tailwind CSS. Uses PAS, AIDA, and BAB frameworks for optimized copy/components (Heroes, Features, Pricing). Focuses on Core Web Vitals/SEO. |
+
+### marketing
+
+| Skill | Description |
+|-------|-------------|
+| [brand-guidelines-community](../skills/brand-guidelines-community) | To access Anthropic's official brand identity and style resources, use this skill. |
+| [growth-engine](../skills/growth-engine) | Motor de crescimento para produtos digitais -- growth hacking, SEO, ASO, viral loops, email marketing, CRM, referral programs e aquisicao organica. |
+| [instagram](../skills/instagram) | Integracao completa com Instagram via Graph API. Publicacao, analytics, comentarios, DMs, hashtags, agendamento, templates e gestao de contas Business/Creator. |
+| [instagram-automation](../skills/instagram-automation) | Automate Instagram tasks via Rube MCP (Composio): create posts, carousels, manage media, get insights, and publishing limits. Always search tools first for current schemas. |
+| [launch-strategy](../skills/launch-strategy) | You are an expert in SaaS product launches and feature announcements. Your goal is to help users plan launches that build momentum, capture attention, and convert interest into users. |
+| [linkedin-automation](../skills/linkedin-automation) | Automate LinkedIn tasks via Rube MCP (Composio): create posts, manage profile, company info, comments, and image uploads. Always search tools first for current schemas. |
+| [linkedin-cli](../skills/linkedin-cli) | Use when automating LinkedIn via CLI: fetch profiles, search people/companies, send messages, manage connections, create posts, and Sales Navigator. |
+| [local-legal-seo-audit](../skills/local-legal-seo-audit) | Audit and improve local SEO for law firms, attorneys, forensic experts and legal/professional services sites with local presence, focusing on GBP, directories, E-E-A-T and practice/location pages. |
+| [programmatic-seo](../skills/programmatic-seo) | Design and evaluate programmatic SEO strategies for creating SEO-driven pages at scale using templates and structured data. |
+| [reddit-automation](../skills/reddit-automation) | Automate Reddit tasks via Rube MCP (Composio): search subreddits, create posts, manage comments, and browse top content. Always search tools first for current schemas. |
+| [tiktok-automation](../skills/tiktok-automation) | Automate TikTok tasks via Rube MCP (Composio): upload/publish videos, post photos, manage content, and view user profiles/stats. Always search tools first for current schemas. |
+| [twitter-automation](../skills/twitter-automation) | Automate Twitter/X tasks via Rube MCP (Composio): posts, search, users, bookmarks, lists, media. Always search tools first for current schemas. |
+| [youtube-automation](../skills/youtube-automation) | Automate YouTube tasks via Rube MCP (Composio): upload videos, manage playlists, search content, get analytics, and handle comments. Always search tools first for current schemas. |
+
+### uncategorized
+
+| Skill | Description |
+|-------|-------------|
+| [content-strategy](../skills/content-strategy) | Plan a content strategy, topic clusters, editorial roadmap, and content mix for traffic, authority, and lead generation. Use when deciding what to publish, what topics to prioritize, or how to structu |
+| [seo-competitor-pages](../skills/seo-competitor-pages) | Generate SEO-optimized competitor comparison and alternatives pages. Covers "X vs Y" layouts, "alternatives to X" pages, feature matrices, schema markup, and conversion optimization. Use when user say |
+| [seo-dataforseo](../skills/seo-dataforseo) | Use DataForSEO for live SERPs, keyword metrics, backlinks, competitor analysis, on-page checks, and AI visibility data. Trigger when the user needs real SEO data rather than static guidance. |
+| [seo-geo](../skills/seo-geo) | Optimize content for AI Overviews, ChatGPT, Perplexity, and other AI search systems. Use when improving GEO, AI citations, llms.txt readiness, crawler accessibility, and passage-level citability. |
+| [seo-hreflang](../skills/seo-hreflang) | Hreflang and international SEO audit, validation, and generation. Detects common mistakes, validates language/region codes, and generates correct hreflang implementations. Use when user says "hreflang |
+| [seo-images](../skills/seo-images) | Image optimization analysis for SEO and performance. Checks alt text, file sizes, formats, responsive images, lazy loading, and CLS prevention. Use when user says "image optimization", "alt text", "im |
+| [seo-page](../skills/seo-page) | Deep single-page SEO analysis covering on-page elements, content quality, technical meta tags, schema, images, and performance. Use when user says "analyze this page", "check page SEO", or provides a  |
+| [seo-programmatic](../skills/seo-programmatic) | Plan and audit programmatic SEO pages generated at scale from structured data. Use when designing templates, URL systems, internal linking, quality gates, and index-bloat safeguards for pages at scale |
+| [seo-schema](../skills/seo-schema) | Detect, validate, and generate Schema.org structured data. JSON-LD format preferred. Use when user says "schema", "structured data", "rich results", "JSON-LD", or "markup".  |
+| [seo-sitemap](../skills/seo-sitemap) | Analyze existing XML sitemaps or generate new ones with industry templates. Validates format, URLs, and structure. Use when user says "sitemap", "generate sitemap", "sitemap issues", or "XML sitemap". |
+
+### web-development
+
+| Skill | Description |
+|-------|-------------|
+| [seo-technical](../skills/seo-technical) | Audit technical SEO across crawlability, indexability, security, URLs, mobile, Core Web Vitals, structured data, JavaScript rendering, and related platform signals like robots.txt and AI crawler acces |
+
+
+---
+
+## Episode Summary
+
+1. **Hacker News (Show HN):** Single post hit front page 3 weeks after starting development. Thousands of users in one day.
+2. **GitHub:** Open-source distribution — 21K+ stars, 250K+ developers.
+3. **Reddit:** Targeted self-hosted and developer subreddits.
+4. **SEO:** Using Ahrefs for organic keyword targeting.
+5. Monetization came later — waited until users requested team collaboration features, then made that the paid tier.
+---
